@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T13:50:49+00:00",
+ "generated": "2026-12-09T15:54:25+00:00",
  "site": "https://mughal984.github.io/Umar-seo-ai/",
  "ai": true,
  "sites": [
   {
    "url": "https://mughal984.github.io/Umar-seo-ai/",
    "status": 200,
-   "ms": 63,
+   "ms": 172,
    "title": "UMA SEO AI - Free automated SEO agent",
    "meta": "A free SEO agent that audits your site every day, checks speed with Google PageSpeed, compares competitors, finds keywords and writes SEO articles.",
    "h1": 1,
@@ -58,7 +58,7 @@
   {
    "url": "https://uphotos.org/",
    "status": 200,
-   "ms": 280,
+   "ms": 422,
    "title": "Uphoto: Free Passport Photo Maker Online (Any Country)",
    "meta": "Make a passport size photo online free. Uphoto sets the correct size, pixels and background color for countries worldwide, then exports JPG or PDF instantly.",
    "h1": 1,
@@ -92,7 +92,7 @@
      "bp": 100,
      "fcp": "1.7 s",
      "lcp": "1.7 s",
-     "tbt": "0 ms",
+     "tbt": "10 ms",
      "cls": "0.013"
     }
    }
@@ -100,7 +100,7 @@
   {
    "url": "https://speakanalytics.pages.dev/",
    "status": 200,
-   "ms": 183,
+   "ms": 339,
    "title": "SpeakMySite - Check your website by voice",
    "meta": "Check your website, YouTube channel and social pages by voice or text. Get simple answers in your own language. Free, made for people who cannot read or write.",
    "h1": 1,
@@ -134,7 +134,7 @@
      "bp": 100,
      "fcp": "0.9 s",
      "lcp": "0.9 s",
-     "tbt": "10 ms",
+     "tbt": "0 ms",
      "cls": "0"
     }
    }
@@ -142,7 +142,7 @@
   {
    "url": "https://poxstudio.netlify.app/",
    "status": 200,
-   "ms": 299,
+   "ms": 527,
    "title": "Free YouTube Thumbnail Maker Online - No Watermark | POX Studio",
    "meta": "Free YouTube thumbnail maker and photo editor online. Add text, badges and effects, export HD 1280x720 with no watermark. No signup needed.",
    "h1": 1,
@@ -184,7 +184,7 @@
   {
    "url": "https://umarcalm.pages.dev/",
    "status": 200,
-   "ms": 107,
+   "ms": 168,
    "title": "Family Stories: Turn Memories into a Story | UmarCalm",
    "meta": "UmarCalm is a family stories website only. Turn one memory of your grandparents or parents into a story with our free AI story writer, in any language.",
    "h1": 1,
@@ -218,7 +218,7 @@
      "bp": 100,
      "fcp": "0.8 s",
      "lcp": "0.8 s",
-     "tbt": "40 ms",
+     "tbt": "10 ms",
      "cls": "0.029"
     }
    }
@@ -228,7 +228,7 @@
   {
    "url": "https://ahrefs.com",
    "status": 200,
-   "ms": 89,
+   "ms": 180,
    "title": "Ahrefs—AI Marketing Platform Powered by Big Data",
    "meta": "We help marketers drive visibility across AI search, SEO, content, and social – with the largest AI and search databases online.",
    "h1": 1,
@@ -258,7 +258,7 @@
   {
    "url": "https://www.semrush.com",
    "status": 200,
-   "ms": 177,
+   "ms": 442,
    "title": "Semrush: Your Unfair Advantage for Growing Brand Visibility",
    "meta": "Semrush is the leading platform to grow and measure brand visibility across AI search, SEO, PPC, social, and more.",
    "h1": 1,
@@ -288,7 +288,7 @@
   {
    "url": "https://moz.com",
    "status": 200,
-   "ms": 58,
+   "ms": 173,
    "title": "Moz - SEO Software for Smarter Marketing",
    "meta": "Backed by the largest community of SEOs on the planet, Moz builds the tools that make SEO, content marketing, market research, digital PR, and local SEO easy. Start your free trial today!",
    "h1": 1,
@@ -322,15 +322,15 @@
   {
    "url": "https://surfer.ai/",
    "status": 200,
-   "ms": 166,
+   "ms": 566,
    "title": "Surfer - AI Visibility Platform to Get Cited in AI Search",
    "meta": "Get your brand mentioned and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews. Track your AI visibility, close mention gaps and create content AI cites and Google ranks.",
    "h1": 1,
    "h2": 6,
-   "words": 3979,
-   "imgs": 99,
-   "no_alt": 82,
-   "int": 107,
+   "words": 3994,
+   "imgs": 100,
+   "no_alt": 83,
+   "int": 108,
    "ext": 51,
    "canonical": true,
    "viewport": true,
@@ -349,23 +349,23 @@
     },
     {
      "l": "warn",
-     "t": "82 images par alt text nahi hai"
+     "t": "83 images par alt text nahi hai"
     }
    ]
   },
   {
    "url": "https://seranking.com",
    "status": 200,
-   "ms": 647,
+   "ms": 713,
    "title": "SE Ranking: SEO software with data you can trust",
    "meta": "SEO software for agencies and in-house teams. Research keywords, track rankings, audit sites, and report on performance with data that holds up.",
    "h1": 1,
    "h2": 10,
-   "words": 1882,
+   "words": 1880,
    "imgs": 95,
    "no_alt": 66,
-   "int": 150,
-   "ext": 15,
+   "int": 149,
+   "ext": 16,
    "canonical": true,
    "viewport": true,
    "lang": true,
@@ -389,7 +389,7 @@
   }
  ],
  "gaps": [
-  "Muqable ki sites mein average 2347 words hain, tumhari site mein 331",
+  "Muqable ki sites mein average 2349 words hain, tumhari site mein 331",
   "Muqable ki sites mein average 10 H2 headings hain, tumhari site mein 5",
   "Muqable ki sites mein average 79 images hain, tumhari site mein 0",
   "Muqable ki sites mein average 152 internal links hain, tumhari site mein 5"
@@ -594,68 +594,39 @@
    "seo checker meaning"
   ],
   "tags": [
-   "seo checker free",
-   "seo checker youtube",
-   "seo checker domain authority",
-   "seo heading checker",
-   "seo performance checker",
+   "seo checker",
+   "seo check google",
+   "seo checker by url",
+   "seo check score",
+   "seo checker speed",
+   "seo checker content",
+   "seo checker domain",
+   "seo error checker",
    "seo checker shopify",
-   "seo checker etsy",
    "seo checker plugin",
-   "seo check traffic",
-   "seo check domain name",
-   "seo checker spam score",
-   "seo check lighthouse",
-   "seo readability checker",
-   "seo plagiarism checker free",
-   "seo check score"
+   "seo heading checker",
+   "seo image checker",
+   "seo checker api",
+   "seo checker traffic",
+   "seo test google"
   ],
   "titles": [
-   "Free SEO Checker: Analyze Your Site Score",
-   "Shopify SEO Checker & Store Analyzer",
-   "Free YouTube SEO Checker for Videos",
-   "Website SEO Performance Checker Tool",
-   "Free SEO Check Domain Name & DA Score"
+   "Free SEO Checker by URL: Instant Website Audit",
+   "SEO Check by Google: Analyze Your Site Score",
+   "Best SEO Error Checker: Fix Website Issues Fast",
+   "Shopify SEO Checker: Optimize Store Rankings",
+   "SEO Heading & Image Checker for Content"
   ]
  },
- "plan": [
-  {
-   "priority": "high",
-   "title": "Content Ki Length Aur Quality Mein Izafa Karein",
-   "detail": "Aap ki site par sirf 331 words hain jabkay competitors ke pas average 2347 words hain. Content ko detail mein likhein, topic ko poora cover karein aur kam az kam 1500-2000 words ka informative content shamil karein."
-  },
-  {
-   "priority": "high",
-   "title": "Relevant Images Aur Alt Tags Add Karein",
-   "detail": "Site par abhi 0 images hain jabkay competitors 79 images use kar rahe hain. High-quality, compressed images aur infographics shamil karein aur un mein SEO-friendly alt text zaroor lagayein."
-  },
-  {
-   "priority": "high",
-   "title": "Internal Linking Structure Ko Behtar Banayein",
-   "detail": "Aap ki site par sirf 5 internal links hain jabkay muqable ki sites par average 152 hain. Apni site ke doosre relevant pages aur articles ko aapas mein link karein taake crawling aur link juice flow behtar ho."
-  },
-  {
-   "priority": "medium",
-   "title": "Subheadings (H2 aur H3) Ka Istemal Barhayein",
-   "detail": "Competitors ki average 10 H2 headings hain jabkay aap ki site par sirf 5 hain. Content ko behtar tareeqe se structure karne ke liye mazeed subtopics aur H2/H3 headings shamil karein."
-  },
-  {
-   "priority": "medium",
-   "title": "Title Tag Aur Meta Description Optimize Karein",
-   "detail": "Apne main keyword ko shamil karte hue catchy Title Tag (50-60 characters) aur compelling Meta Description (150-160 characters) likhein taake Search Engine Result Pages (SERP) mein Click-Through Rate (CTR) barhe."
-  },
-  {
-   "priority": "medium",
-   "title": "Schema Markup (Structured Data) Lagayein",
-   "detail": "Site par Article, FAQ, ya Product Schema Markup add karein taake Google search results mein rich snippets nazar aayein aur click-through rate mein izafa ho."
-  },
-  {
-   "priority": "low",
-   "title": "Existing Speed Aur Technical Performance Maintain Rakhein",
-   "detail": "Aap ka Mobile Performance Score 100/100 hai (LCP 0.9s, TBT 0ms). Naya content aur images add karte waqt image compression aur caching ka khayal rakhein taake speed kharab na ho."
-  }
- ],
+ "plan": [],
  "articles": [
+  {
+   "slug": "seo-checker-by-url",
+   "title": "How to Use a Free SEO Checker by URL for Instant Audits",
+   "desc": "Learn how to use a free SEO checker by URL to run instant website audits, fix technical issues, find keyword ideas, and outrank competitors.",
+   "date": "2026-12-09",
+   "keyword": "seo checker by url"
+  },
   {
    "slug": "seo-checker-youtube",
    "title": "How to Use a Free SEO Checker for YouTube Videos",
@@ -788,14 +759,9 @@
    "desc": "Learn how an SEO checker AI streamlines site audits, uncovers keyword opportunities, and analyzes competitors to boost your website's search performance.",
    "date": "2026-11-10",
    "keyword": "seo checker ai"
-  },
-  {
-   "slug": "seo-checker-for-website",
-   "title": "How to Use a Free SEO Checker for Website Audits",
-   "desc": "Learn how to use a free SEO checker for website audits. Follow this step-by-step guide to fix technical errors, optimize content, and boost rankings.",
-   "date": "2026-11-10",
-   "keyword": "seo checker for website"
   }
  ],
- "errors": []
+ "errors": [
+  "plan: Gemini fail (gemini-3.8-flash:no reply,gemini-3.7-flash:no reply,gemini-flash-latest:no reply). Google ne kaha: The read operation timed out"
+ ]
 }
