@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T17:28:42+00:00",
+ "generated": "2026-12-11T18:55:08+00:00",
  "site": "https://mughal984.github.io/Umar-seo-ai/",
  "ai": true,
  "sites": [
   {
    "url": "https://mughal984.github.io/Umar-seo-ai/",
    "status": 200,
-   "ms": 190,
+   "ms": 145,
    "title": "UMA SEO AI - Free automated SEO agent",
    "meta": "A free SEO agent that audits your site every day, checks speed with Google PageSpeed, compares competitors, finds keywords and writes SEO articles.",
    "h1": 1,
@@ -58,7 +58,7 @@
   {
    "url": "https://uphotos.org/",
    "status": 200,
-   "ms": 363,
+   "ms": 307,
    "title": "Uphoto: Free Passport Photo Maker Online (Any Country)",
    "meta": "Make a passport size photo online free. Uphoto sets the correct size, pixels and background color for countries worldwide, then exports JPG or PDF instantly.",
    "h1": 1,
@@ -92,15 +92,15 @@
      "bp": 100,
      "fcp": "1.7 s",
      "lcp": "1.7 s",
-     "tbt": "0 ms",
-     "cls": "0.012"
+     "tbt": "10 ms",
+     "cls": "0.013"
     }
    }
   },
   {
    "url": "https://speakanalytics.pages.dev/",
    "status": 200,
-   "ms": 218,
+   "ms": 184,
    "title": "SpeakMySite - Check your website by voice",
    "meta": "Check your website, YouTube channel and social pages by voice or text. Get simple answers in your own language. Free, made for people who cannot read or write.",
    "h1": 1,
@@ -134,7 +134,7 @@
      "bp": 100,
      "fcp": "0.9 s",
      "lcp": "0.9 s",
-     "tbt": "0 ms",
+     "tbt": "20 ms",
      "cls": "0"
     }
    }
@@ -142,7 +142,7 @@
   {
    "url": "https://poxstudio.netlify.app/",
    "status": 200,
-   "ms": 607,
+   "ms": 391,
    "title": "Free YouTube Thumbnail Maker Online - No Watermark | POX Studio",
    "meta": "Free YouTube thumbnail maker and photo editor online. Add text, badges and effects, export HD 1280x720 with no watermark. No signup needed.",
    "h1": 1,
@@ -177,14 +177,14 @@
      "fcp": "1.0 s",
      "lcp": "1.0 s",
      "tbt": "0 ms",
-     "cls": "0.012"
+     "cls": "0.01"
     }
    }
   },
   {
    "url": "https://umarcalm.pages.dev/",
    "status": 200,
-   "ms": 216,
+   "ms": 134,
    "title": "Family Stories: Turn Memories into a Story | UmarCalm",
    "meta": "UmarCalm is a family stories website only. Turn one memory of your grandparents or parents into a story with our free AI story writer, in any language.",
    "h1": 1,
@@ -218,8 +218,8 @@
      "bp": 100,
      "fcp": "0.8 s",
      "lcp": "0.8 s",
-     "tbt": "20 ms",
-     "cls": "0.029"
+     "tbt": "60 ms",
+     "cls": "0.032"
     }
    }
   }
@@ -228,7 +228,7 @@
   {
    "url": "https://ahrefs.com",
    "status": 200,
-   "ms": 262,
+   "ms": 42,
    "title": "Ahrefs—AI Marketing Platform Powered by Big Data",
    "meta": "We help marketers drive visibility across AI search, SEO, content, and social – with the largest AI and search databases online.",
    "h1": 1,
@@ -258,7 +258,7 @@
   {
    "url": "https://www.semrush.com",
    "status": 200,
-   "ms": 414,
+   "ms": 224,
    "title": "Semrush: Your Unfair Advantage for Growing Brand Visibility",
    "meta": "Semrush is the leading platform to grow and measure brand visibility across AI search, SEO, PPC, social, and more.",
    "h1": 1,
@@ -288,15 +288,15 @@
   {
    "url": "https://moz.com",
    "status": 200,
-   "ms": 181,
+   "ms": 79,
    "title": "Moz - SEO Software for Smarter Marketing",
    "meta": "Backed by the largest community of SEOs on the planet, Moz builds the tools that make SEO, content marketing, market research, digital PR, and local SEO easy. Start your free trial today!",
    "h1": 1,
    "h2": 16,
-   "words": 2656,
+   "words": 2698,
    "imgs": 49,
    "no_alt": 15,
-   "int": 181,
+   "int": 182,
    "ext": 16,
    "canonical": true,
    "viewport": true,
@@ -322,7 +322,7 @@
   {
    "url": "https://surfer.ai/",
    "status": 200,
-   "ms": 424,
+   "ms": 343,
    "title": "Surfer - AI Visibility Platform to Get Cited in AI Search",
    "meta": "Get your brand mentioned and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews. Track your AI visibility, close mention gaps and create content AI cites and Google ranks.",
    "h1": 1,
@@ -356,7 +356,7 @@
   {
    "url": "https://seranking.com",
    "status": 200,
-   "ms": 1556,
+   "ms": 808,
    "title": "SE Ranking: SEO software with data you can trust",
    "meta": "SEO software for agencies and in-house teams. Research keywords, track rankings, audit sites, and report on performance with data that holds up.",
    "h1": 1,
@@ -389,10 +389,10 @@
   }
  ],
  "gaps": [
-  "Muqable ki sites mein average 2351 words hain, tumhari site mein 331",
+  "Muqable ki sites mein average 2359 words hain, tumhari site mein 331",
   "Muqable ki sites mein average 10 H2 headings hain, tumhari site mein 5",
   "Muqable ki sites mein average 79 images hain, tumhari site mein 0",
-  "Muqable ki sites mein average 152 internal links hain, tumhari site mein 5"
+  "Muqable ki sites mein average 153 internal links hain, tumhari site mein 5"
  ],
  "keywords": {
   "count": 1046,
@@ -407,6 +407,7 @@
    "is a free seo audit tool",
    "is one of the free seo audit tool",
    "what is keyword research",
+   "how to keyword search keybind",
    "how to search a keyword in numbers",
    "how keyword research",
    "how keyword search",
@@ -532,10 +533,10 @@
    "seo checker for website",
    "seo checker free tool",
    "seo checker for content",
-   "seo checker for article",
    "seo checker free google",
    "seo checker for blog",
    "seo checker for youtube",
+   "seo checker for article",
    "seo checker google chrome extension",
    "seo checker github",
    "google seo checker extension",
@@ -593,68 +594,75 @@
    "seo checker meaning"
   ],
   "tags": [
-   "seo content checker free",
-   "seo checker domain authority",
-   "seo heading checker",
-   "seo image checker",
-   "seo performance checker",
-   "seo checker traffic",
-   "seo checker shopify",
-   "seo readability checker",
+   "seo checker",
+   "seo error checker",
    "seo checker score",
-   "seo checker no sign up",
-   "seo checker open source",
-   "javascript seo checker",
-   "seo checker speed",
-   "seo plagiarism checker free",
-   "seo check google analytics"
+   "seo readability checker",
+   "domain authority checker",
+   "seo performance checker",
+   "seo check online",
+   "seo density checker",
+   "seo image checker",
+   "seo heading checker",
+   "seo index checker",
+   "technical seo audit",
+   "website seo test",
+   "seo traffic check",
+   "free site analysis"
   ],
   "titles": [
-   "Free SEO Content Checker: Optimize Your Article",
-   "SEO Checker Domain Authority: Free Online Tool",
-   "SEO Image Checker: Optimize Images for Web SEO",
-   "SEO Performance Checker: Free Website Audit",
-   "Free SEO Checker Shopify: Improve Site Score"
+   "Free SEO Checker Online Tool: Instant Site Analysis",
+   "SEO Error Checker: Find and Fix Technical Issues",
+   "Best SEO Score Checker: Boost Your Search Rankings",
+   "SEO Readability Checker: Write High-Ranking Content",
+   "SEO Checker Domain Authority Guide & Free Tool"
   ]
  },
  "plan": [
   {
    "priority": "high",
-   "title": "Content ki taadad (Word Count) ko 2000+ words tak barhaen",
-   "detail": "Aap ki site par sirf 331 words hain jabke competitors ki sites par average 2351 words hain. Search engine mein top rank karne ke liye comprehensive aur detailed content likhein."
+   "title": "Content ki Lambai aur Depth Barhayein (331 se 2000+ Words)",
+   "detail": "Competitors ke average 2359 words hain jabke aapki site par sirf 331 words hain. Topic ko gehrai se cover karein, user ke tamam sawalat ke jawabat dein aur relevant keywords natural tareeqay se shamil karein taakay page search engine mein authoritative banay."
   },
   {
    "priority": "high",
-   "title": "Relevant Images shamil karein aur Alt Tags lagayein",
-   "detail": "Competitors ke paas average 79 images hain jabke aap ki site par 0 images hain. High-quality images shamil karein aur un mein visual context aur SEO keywords ke sath Alt text lazmi use karein."
+   "title": "Relevant Images aur Visuals Shamil Karein (0 se 20+ Images)",
+   "detail": "Muqable ki sites mein average 79 images hain aur aapki site par 0 hain. Article se juray infographics, charts, aur product/topic images lagayein. Sab images WebP format mein hon aur descriptive Alt text lazmi shamil karein."
   },
   {
    "priority": "high",
-   "title": "Internal Links ka mazeed jaal (Structure) banayein",
-   "detail": "Aap ki site par sirf 5 internal links hain jabke muqablay ki sites par 152 hain. Apne relevant pages aur articles ko aapas mein link karein taake link juice aur user navigation improve ho."
+   "title": "Internal Linking Structure ko Mazboot Karein",
+   "detail": "Competitors ke paas 153 internal links hain jabke aapke sirf 5 hain. Apne doosre relevant pages, guides, aur blog posts ko contextual anchor texts ke zariye link karein taakay link equity barhay aur crawlability behtar ho."
   },
   {
    "priority": "medium",
-   "title": "H2 Headings ki taadad barha kar content structure karein",
-   "detail": "Competitors 10 H2 headings use kar rahe hain aur aap ki site par sirf 5 hain. Content ko mazeed sub-headings (H2 aur H3) mein divide karein taake users aur search engine crawlers ko parhne mein aasani ho."
+   "title": "H2 aur H3 Headings ki Tadaad aur Structure Barhayein",
+   "detail": "Competitors 10 H2 use kar rahe hain aur aapke paas 5 hain. Content ko behtar structure dene ke liye 5-6 naye H2 subheadings banayein (maslan: Pros & Cons, Step-by-Step Guide, Common Mistakes) aur unke andar H3 headings use karein."
   },
   {
    "priority": "medium",
-   "title": "Click-Through Rate (CTR) ke liye Title aur Meta Description optimize karein",
-   "detail": "Agarchay SEO score acha hai, lekin high-volume main keywords aur compelling call-to-action ke sath title aur meta description update karein taake SERP par clicks zyada milen."
+   "title": "Title Tag aur Meta Description Optimize Karein",
+   "detail": "CTR barhane ke liye Title Tag ko attractive banayein jaise: '[Primary Keyword]: Mukammal Guide [Saal]'. Meta description 150-160 characters mein clear call-to-action (CTA) aur main keyword ke sath likhein taakay search clicks barhein."
+  },
+  {
+   "priority": "medium",
+   "title": "FAQ Section aur Schema Markup Add Karein",
+   "detail": "Log topic se mutaliq jo sawalat poochte hain (People Also Ask), unke 4 se 5 jawabat page ke aakhir mein shamil karein aur unpar FAQPage Schema markup lagayein taakay Google search par rich snippets mil sakein."
   },
   {
    "priority": "low",
-   "title": "Schema Markup (Structured Data) add karein",
-   "detail": "Search engines ko content mazeed behtar samajhne aur rich snippets (jaise FAQs, Ratings) hasil karne ke liye FAQ Schema ya Article Schema shamil karein."
-  },
-  {
-   "priority": "low",
-   "title": "Page Speed aur Core Web Vitals ko 100/100 par retain rakhein",
-   "detail": "Aap ki speed metrics (FCP 0.9s, LCP 0.9s, TBT 0ms) behtareen hain. Nayi images add karte waqt WebP format aur lazy loading istemal karein taake speed par koi asar na pare."
+   "title": "Fast Mobile Speed aur Core Web Vitals ko Barqarar Rakhein",
+   "detail": "Aapka speed score 100/100 hai jo ke zabardast hai. Naye images aur lamba content dalte waqt lazy loading use karein taakay aapka FCP aur LCP (0.9s) isi tarah fast rahe aur performance kharab na ho."
   }
  ],
  "articles": [
+  {
+   "slug": "seo-error-checker",
+   "title": "How to Use an SEO Error Checker to Fix Site Issues",
+   "desc": "Discover how to identify and fix technical site issues using an SEO error checker. Boost crawlability, improve user experience, and protect search rankings.",
+   "date": "2026-12-11",
+   "keyword": "seo error checker"
+  },
   {
    "slug": "seo-content-checker-free",
    "title": "How to Use a Free SEO Content Checker for Blog Posts",
@@ -787,13 +795,6 @@
    "desc": "Perform a complete SEO checker audit to find technical errors, analyze keyword performance, and benchmark competitors for higher search rankings.",
    "date": "2026-11-11",
    "keyword": "seo checker audit"
-  },
-  {
-   "slug": "seo-checker-free-online",
-   "title": "How to Use a Free Online SEO Checker for Your Website",
-   "desc": "Learn how to use a free online SEO checker to audit your site, discover AI keyword ideas, compare competitors, and boost your search engine rankings.",
-   "date": "2026-11-10",
-   "keyword": "seo checker free online"
   }
  ],
  "errors": []
