@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T08:53:52+00:00",
+ "generated": "2026-12-20T08:56:01+00:00",
  "site": "https://mughal984.github.io/Umar-seo-ai/",
  "ai": true,
  "sites": [
   {
    "url": "https://mughal984.github.io/Umar-seo-ai/",
    "status": 200,
-   "ms": 99,
+   "ms": 163,
    "title": "UMA SEO AI - Free automated SEO agent",
    "meta": "A free SEO agent that audits your site every day, checks speed with Google PageSpeed, compares competitors, finds keywords and writes SEO articles.",
    "h1": 1,
@@ -58,16 +58,16 @@
   {
    "url": "https://uphotos.org/",
    "status": 200,
-   "ms": 230,
+   "ms": 197,
    "title": "Uphoto: Free Passport Photo Maker Online (Any Country)",
    "meta": "Make a passport size photo online free. Uphoto sets the correct size, pixels and background color for countries worldwide, then exports JPG or PDF instantly.",
    "h1": 1,
    "h2": 16,
-   "words": 2486,
-   "imgs": 15,
+   "words": 2488,
+   "imgs": 16,
    "no_alt": 0,
    "int": 80,
-   "ext": 21,
+   "ext": 23,
    "canonical": true,
    "viewport": true,
    "lang": true,
@@ -88,7 +88,7 @@
     "mobile": {
      "perf": 98,
      "seo": 100,
-     "acc": 100,
+     "acc": 97,
      "bp": 100,
      "fcp": "1.7 s",
      "lcp": "1.7 s",
@@ -100,7 +100,7 @@
   {
    "url": "https://speakanalytics.pages.dev/",
    "status": 200,
-   "ms": 107,
+   "ms": 216,
    "title": "SpeakMySite - Check your website by voice",
    "meta": "Check your website, YouTube channel and social pages by voice or text. Get simple answers in your own language. Free, made for people who cannot read or write.",
    "h1": 1,
@@ -134,7 +134,7 @@
      "bp": 100,
      "fcp": "0.9 s",
      "lcp": "0.9 s",
-     "tbt": "0 ms",
+     "tbt": "30 ms",
      "cls": "0"
     }
    }
@@ -142,7 +142,7 @@
   {
    "url": "https://poxstudio.netlify.app/",
    "status": 200,
-   "ms": 324,
+   "ms": 356,
    "title": "Free YouTube Thumbnail Maker Online - No Watermark | POX Studio",
    "meta": "Free YouTube thumbnail maker and photo editor online. Add text, badges and effects, export HD 1280x720 with no watermark. No signup needed.",
    "h1": 1,
@@ -177,14 +177,14 @@
      "fcp": "1.0 s",
      "lcp": "1.0 s",
      "tbt": "0 ms",
-     "cls": "0.01"
+     "cls": "0.012"
     }
    }
   },
   {
    "url": "https://umarcalm.pages.dev/",
    "status": 200,
-   "ms": 117,
+   "ms": 83,
    "title": "Family Stories: Turn Memories into a Story | UmarCalm",
    "meta": "UmarCalm is a family stories website only. Turn one memory of your grandparents or parents into a story with our free AI story writer, in any language.",
    "h1": 1,
@@ -218,7 +218,7 @@
      "bp": 100,
      "fcp": "0.8 s",
      "lcp": "0.8 s",
-     "tbt": "0 ms",
+     "tbt": "50 ms",
      "cls": "0.029"
     }
    }
@@ -228,7 +228,7 @@
   {
    "url": "https://ahrefs.com",
    "status": 200,
-   "ms": 44,
+   "ms": 49,
    "title": "Ahrefs—AI Marketing Platform Powered by Big Data",
    "meta": "We help marketers drive visibility across AI search, SEO, content, and social – with the largest AI and search databases online.",
    "h1": 1,
@@ -258,7 +258,7 @@
   {
    "url": "https://www.semrush.com",
    "status": 200,
-   "ms": 263,
+   "ms": 247,
    "title": "Semrush: Your Unfair Advantage for Growing Brand Visibility",
    "meta": "Semrush is the leading platform to grow and measure brand visibility across AI search, SEO, PPC, social, and more.",
    "h1": 1,
@@ -288,7 +288,7 @@
   {
    "url": "https://moz.com",
    "status": 200,
-   "ms": 69,
+   "ms": 95,
    "title": "Moz - SEO Software for Smarter Marketing",
    "meta": "Backed by the largest community of SEOs on the planet, Moz builds the tools that make SEO, content marketing, market research, digital PR, and local SEO easy. Start your free trial today!",
    "h1": 1,
@@ -322,7 +322,7 @@
   {
    "url": "https://surfer.ai/",
    "status": 200,
-   "ms": 223,
+   "ms": 240,
    "title": "Surfer - AI Visibility Platform to Get Cited in AI Search",
    "meta": "Get your brand mentioned and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews. Track your AI visibility, close mention gaps and create content AI cites and Google ranks.",
    "h1": 1,
@@ -356,7 +356,7 @@
   {
    "url": "https://seranking.com",
    "status": 200,
-   "ms": 724,
+   "ms": 696,
    "title": "SE Ranking: SEO software with data you can trust",
    "meta": "SEO software for agencies and in-house teams. Research keywords, track rankings, audit sites, and report on performance with data that holds up.",
    "h1": 1,
@@ -395,7 +395,7 @@
   "Muqable ki sites mein average 152 internal links hain, tumhari site mein 5"
  ],
  "keywords": {
-  "count": 1046,
+  "count": 1044,
   "questions": [
    "what is seo checker",
    "how check seo",
@@ -594,31 +594,69 @@
   ],
   "tags": [
    "SEO Checker",
-   "Website Audit",
-   "Keyword Density",
-   "Page Speed SEO",
-   "SEO Title",
-   "Traffic Checker",
-   "AI SEO Tool",
+   "Site Audit",
+   "AI SEO",
    "Heading Checker",
-   "Competitor Traffic",
-   "Site Performance",
-   "Content Optimization",
-   "Keyword Ideas",
+   "Spam Score",
+   "Blog SEO",
+   "Traffic Checker",
+   "Free SEO Tools",
+   "SEO Speed",
+   "Keyword Audit",
+   "Competitor SEO",
    "SEO Analysis",
-   "Index Checker",
-   "SERP Ranking"
+   "Content Audit",
+   "SEO Index",
+   "On-Page SEO"
   ],
   "titles": [
    "Free AI SEO Checker & Site Audit Tool",
-   "SEO Checker: Audit Websites & Keywords",
-   "Free SEO Title and Headline Checker",
-   "Instant SEO Speed & Performance Checker",
-   "Free SEO Traffic Checker & Competitor Tool"
+   "Instant SEO Checker: No Sign Up Required",
+   "SEO Heading Checker: Optimize H1 to H6 Tags",
+   "Run a Free SEO Check & Audit in Seconds",
+   "Smart SEO Checker for Blog Posts & Traffic"
   ]
  },
- "plan": [],
+ "plan": [
+  {
+   "priority": "high",
+   "title": "Content Ki Length Aur Informative Text Barhain",
+   "detail": "Aap ki site par sirf 331 words hain jabke muqable ki sites par average 2359 words hain. Content ko detail mein likhein, target keywords shamil karein aur kam se kam 1500-2000 words ka informative content add karein."
+  },
+  {
+   "priority": "high",
+   "title": "Images Aur Visual Content Shamil Karein",
+   "detail": "Muqable ki sites par average 79 images hain jabke aap ki site par 0 hain. Relevant high-quality images, infographics, aur proper Alt Tags (keywords ke sath) add karein taake visual appeal aur image SEO improve ho."
+  },
+  {
+   "priority": "high",
+   "title": "Internal Linking Strategy Ko Behtar Karein",
+   "detail": "Aap ki site par sirf 5 internal links hain jabke competitors ke paas 152 hain. Apne baaqi pages aur relevant articles ko aapas mein link karein taake search engine crawlers aur users asani se navigate kar sakein."
+  },
+  {
+   "priority": "medium",
+   "title": "H2 Subheadings Ki Tadaad Aur Structure Barhain",
+   "detail": "Competitors ke paas average 10 H2 headings hain aur aap ki site par 5 hain. Content ko behtar tareeqe se organise karne ke liye mazeed H2 aur H3 tags use karein jin mein secondary keywords shamil hon."
+  },
+  {
+   "priority": "medium",
+   "title": "Meta Title Aur Meta Description Optimize Karein",
+   "detail": "Naye content ke mutabiq catchy Title Tag (50-60 characters) aur compelling Meta Description (150-160 characters) likhein jin mein primary keyword aur clear call-to-action (CTA) shamil ho."
+  },
+  {
+   "priority": "low",
+   "title": "Mobile Speed Aur Performance Ko Maintain Rakhein",
+   "detail": "Aap ki mobile speed score 100/100 hai jo ke behtareen hai. Naye images aur content add karte waqt image compression (WebP format) zaroor use karein taake speed par koi buri taseer na pare."
+  }
+ ],
  "articles": [
+  {
+   "slug": "seo-heading-checker",
+   "title": "How to Use an SEO Heading Checker to Boost Rankings",
+   "desc": "Learn how to use an SEO heading checker to fix structural issues, optimize your H1-H6 tags, and improve your search engine rankings.",
+   "date": "2026-12-20",
+   "keyword": "seo heading checker"
+  },
   {
    "slug": "seo-checker-title",
    "title": "SEO Title Checker: Optimize Headlines for Higher CTR",
@@ -751,16 +789,7 @@
    "desc": "Track keyword rankings for free with our AI-powered SEO tool. Monitor search positions, analyze competitors, run audits, and boost organic traffic.",
    "date": "2026-11-25",
    "keyword": "seo ranking checker free"
-  },
-  {
-   "slug": "seo-content-quality-checker",
-   "title": "How to Use an SEO Content Quality Checker for Higher Rankings",
-   "desc": "Learn how to use an SEO content quality checker to audit readability, optimize keywords, match search intent, and outrank competitor websites efficiently.",
-   "date": "2026-11-24",
-   "keyword": "seo content quality checker"
   }
  ],
- "errors": [
-  "plan: Gemini fail (gemini-3.8-flash:no reply,gemini-3.7-flash:no reply,gemini-flash-latest:503,gemini-3.5-flash:503). Google ne kaha: The read operation timed out"
- ]
+ "errors": []
 }
