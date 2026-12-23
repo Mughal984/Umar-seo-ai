@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T09:47:59+00:00",
+ "generated": "2026-12-23T09:27:15+00:00",
  "site": "https://mughal984.github.io/Umar-seo-ai/",
  "ai": true,
  "sites": [
   {
    "url": "https://mughal984.github.io/Umar-seo-ai/",
    "status": 200,
-   "ms": 105,
+   "ms": 157,
    "title": "UMA SEO AI - Free automated SEO agent",
    "meta": "A free SEO agent that audits your site every day, checks speed with Google PageSpeed, compares competitors, finds keywords and writes SEO articles.",
    "h1": 1,
@@ -48,8 +48,8 @@
      "seo": 100,
      "acc": 100,
      "bp": 100,
-     "fcp": "0.2 s",
-     "lcp": "0.2 s",
+     "fcp": "0.3 s",
+     "lcp": "0.3 s",
      "tbt": "0 ms",
      "cls": "0"
     }
@@ -58,7 +58,7 @@
   {
    "url": "https://uphotos.org/",
    "status": 200,
-   "ms": 365,
+   "ms": 650,
    "title": "Uphoto: Free Passport Photo Maker Online (Any Country)",
    "meta": "Make a passport size photo online free. Uphoto sets the correct size, pixels and background color for countries worldwide, then exports JPG or PDF instantly.",
    "h1": 1,
@@ -86,13 +86,13 @@
    ],
    "speed": {
     "mobile": {
-     "perf": 97,
+     "perf": 98,
      "seo": 100,
      "acc": 97,
      "bp": 100,
      "fcp": "1.7 s",
      "lcp": "1.7 s",
-     "tbt": "10 ms",
+     "tbt": "50 ms",
      "cls": "0.013"
     }
    }
@@ -100,7 +100,7 @@
   {
    "url": "https://speakanalytics.pages.dev/",
    "status": 200,
-   "ms": 323,
+   "ms": 147,
    "title": "SpeakMySite - Check your website by voice",
    "meta": "Check your website, YouTube channel and social pages by voice or text. Get simple answers in your own language. Free, made for people who cannot read or write.",
    "h1": 1,
@@ -134,7 +134,7 @@
      "bp": 100,
      "fcp": "0.9 s",
      "lcp": "0.9 s",
-     "tbt": "0 ms",
+     "tbt": "10 ms",
      "cls": "0"
     }
    }
@@ -142,7 +142,7 @@
   {
    "url": "https://poxstudio.netlify.app/",
    "status": 200,
-   "ms": 415,
+   "ms": 407,
    "title": "Free YouTube Thumbnail Maker Online - No Watermark | POX Studio",
    "meta": "Free YouTube thumbnail maker and photo editor online. Add text, badges and effects, export HD 1280x720 with no watermark. No signup needed.",
    "h1": 1,
@@ -184,7 +184,7 @@
   {
    "url": "https://umarcalm.pages.dev/",
    "status": 200,
-   "ms": 149,
+   "ms": 95,
    "title": "Family Stories: Turn Memories into a Story | UmarCalm",
    "meta": "UmarCalm is a family stories website only. Turn one memory of your grandparents or parents into a story with our free AI story writer, in any language.",
    "h1": 1,
@@ -212,13 +212,13 @@
    ],
    "speed": {
     "mobile": {
-     "perf": 98,
+     "perf": 100,
      "seo": 100,
      "acc": 100,
      "bp": 100,
      "fcp": "0.8 s",
      "lcp": "0.8 s",
-     "tbt": "160 ms",
+     "tbt": "0 ms",
      "cls": "0.029"
     }
    }
@@ -228,12 +228,12 @@
   {
    "url": "https://ahrefs.com",
    "status": 200,
-   "ms": 171,
+   "ms": 71,
    "title": "Ahrefs—AI Marketing Platform Powered by Big Data",
    "meta": "We help marketers drive visibility across AI search, SEO, content, and social – with the largest AI and search databases online.",
    "h1": 1,
    "h2": 7,
-   "words": 1995,
+   "words": 1996,
    "imgs": 78,
    "no_alt": 18,
    "int": 189,
@@ -258,7 +258,7 @@
   {
    "url": "https://www.semrush.com",
    "status": 200,
-   "ms": 374,
+   "ms": 346,
    "title": "Semrush: Your Unfair Advantage for Growing Brand Visibility",
    "meta": "Semrush is the leading platform to grow and measure brand visibility across AI search, SEO, PPC, social, and more.",
    "h1": 1,
@@ -288,15 +288,15 @@
   {
    "url": "https://moz.com",
    "status": 200,
-   "ms": 65,
+   "ms": 100,
    "title": "Moz - SEO Software for Smarter Marketing",
    "meta": "Backed by the largest community of SEOs on the planet, Moz builds the tools that make SEO, content marketing, market research, digital PR, and local SEO easy. Start your free trial today!",
    "h1": 1,
    "h2": 16,
-   "words": 2654,
+   "words": 2663,
    "imgs": 49,
    "no_alt": 15,
-   "int": 179,
+   "int": 178,
    "ext": 16,
    "canonical": true,
    "viewport": true,
@@ -322,7 +322,7 @@
   {
    "url": "https://surfer.ai/",
    "status": 200,
-   "ms": 280,
+   "ms": 327,
    "title": "Surfer - AI Visibility Platform to Get Cited in AI Search",
    "meta": "Get your brand mentioned and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews. Track your AI visibility, close mention gaps and create content AI cites and Google ranks.",
    "h1": 1,
@@ -356,7 +356,7 @@
   {
    "url": "https://seranking.com",
    "status": 200,
-   "ms": 666,
+   "ms": 674,
    "title": "SE Ranking: SEO software with data you can trust",
    "meta": "SEO software for agencies and in-house teams. Research keywords, track rankings, audit sites, and report on performance with data that holds up.",
    "h1": 1,
@@ -389,13 +389,13 @@
   }
  ],
  "gaps": [
-  "Muqable ki sites mein average 2331 words hain, tumhari site mein 331",
+  "Muqable ki sites mein average 2333 words hain, tumhari site mein 331",
   "Muqable ki sites mein average 9 H2 headings hain, tumhari site mein 5",
   "Muqable ki sites mein average 73 images hain, tumhari site mein 0",
   "Muqable ki sites mein average 149 internal links hain, tumhari site mein 5"
  ],
  "keywords": {
-  "count": 1024,
+  "count": 1025,
   "questions": [
    "what is seo checker",
    "how check seo",
@@ -406,9 +406,9 @@
    "is a free seo audit tool",
    "what is a free seo audit tool",
    "is one of the free seo audit tool",
-   "what is keyword research",
    "how to keyword search keybind",
    "how to search a keyword in numbers",
+   "what is keyword research",
    "how keyword research",
    "how keyword search",
    "how to keyword research for youtube",
@@ -429,7 +429,6 @@
    "what is keyword research in amazon",
    "why keyword research is important in seo",
    "why do keyword research",
-   "how to do keyword research",
    "is keyword tool free",
    "why is keyword research important in seo",
    "what is keyword research tools",
@@ -490,18 +489,18 @@
    "seo check ai",
    "seo check a website",
    "seo checker by google",
+   "seo checker by seekho",
    "seo checker backlinko",
    "seo checker blog",
-   "seo checker by seekho",
    "seo checker backlinks",
    "seo checker by seekhlo",
    "seo checker by url",
    "seo checker best",
    "seo check backlinks",
    "seo check by google",
-   "seo checker content",
-   "seo checker com",
    "seo checker chrome",
+   "seo checker com",
+   "seo checker content",
    "seo checker chrome plugin",
    "seo check chrome extension",
    "seo check chrome",
@@ -527,13 +526,13 @@
    "seo error checker",
    "seo analyzer extension",
    "seo analysis extension",
-   "seo checker free tool",
    "seo checker for website",
+   "seo checker free tool",
+   "seo checker free youtube",
    "seo checker for content",
-   "seo checker free google",
    "seo checker for blog",
+   "seo checker free google",
    "seo checker for youtube",
-   "seo checker free no sign up",
    "seo checker github",
    "seo checker google chrome extension",
    "google seo checker extension",
@@ -737,7 +736,7 @@
   }
  ],
  "errors": [
-  "keywords-ai: Gemini fail (gemini-3.8-flash:503,gemini-3.7-flash:no reply,gemini-flash-latest:no reply,gemini-3.5-flash:no reply). Google ne kaha: This model is currently experiencing high demand. Spikes in demand ",
-  "plan: Gemini fail (gemini-3.8-flash:503,gemini-3.7-flash:503,gemini-flash-latest:503,gemini-3.5-flash:503). Google ne kaha: This model is currently experiencing high demand. Spikes in demand are usually tem"
+  "keywords-ai: Gemini fail (gemini-3.8-flash:no reply,gemini-3.7-flash:503,gemini-flash-latest:no reply,gemini-3.5-flash:no reply). Google ne kaha: The read operation timed out",
+  "plan: Gemini fail (gemini-3.8-flash:503,gemini-3.7-flash:no reply,gemini-flash-latest:503,gemini-3.5-flash:503). Google ne kaha: This model is currently experiencing high demand. Spikes in demand are usuall"
  ]
 }
