@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T09:27:15+00:00",
+ "generated": "2026-12-24T09:40:57+00:00",
  "site": "https://mughal984.github.io/Umar-seo-ai/",
  "ai": true,
  "sites": [
@@ -48,8 +48,8 @@
      "seo": 100,
      "acc": 100,
      "bp": 100,
-     "fcp": "0.3 s",
-     "lcp": "0.3 s",
+     "fcp": "0.2 s",
+     "lcp": "0.2 s",
      "tbt": "0 ms",
      "cls": "0"
     }
@@ -58,7 +58,7 @@
   {
    "url": "https://uphotos.org/",
    "status": 200,
-   "ms": 650,
+   "ms": 267,
    "title": "Uphoto: Free Passport Photo Maker Online (Any Country)",
    "meta": "Make a passport size photo online free. Uphoto sets the correct size, pixels and background color for countries worldwide, then exports JPG or PDF instantly.",
    "h1": 1,
@@ -86,13 +86,13 @@
    ],
    "speed": {
     "mobile": {
-     "perf": 98,
+     "perf": 97,
      "seo": 100,
      "acc": 97,
      "bp": 100,
      "fcp": "1.7 s",
      "lcp": "1.7 s",
-     "tbt": "50 ms",
+     "tbt": "30 ms",
      "cls": "0.013"
     }
    }
@@ -100,7 +100,7 @@
   {
    "url": "https://speakanalytics.pages.dev/",
    "status": 200,
-   "ms": 147,
+   "ms": 129,
    "title": "SpeakMySite - Check your website by voice",
    "meta": "Check your website, YouTube channel and social pages by voice or text. Get simple answers in your own language. Free, made for people who cannot read or write.",
    "h1": 1,
@@ -134,7 +134,7 @@
      "bp": 100,
      "fcp": "0.9 s",
      "lcp": "0.9 s",
-     "tbt": "10 ms",
+     "tbt": "0 ms",
      "cls": "0"
     }
    }
@@ -142,7 +142,7 @@
   {
    "url": "https://poxstudio.netlify.app/",
    "status": 200,
-   "ms": 407,
+   "ms": 433,
    "title": "Free YouTube Thumbnail Maker Online - No Watermark | POX Studio",
    "meta": "Free YouTube thumbnail maker and photo editor online. Add text, badges and effects, export HD 1280x720 with no watermark. No signup needed.",
    "h1": 1,
@@ -177,14 +177,14 @@
      "fcp": "1.0 s",
      "lcp": "1.0 s",
      "tbt": "0 ms",
-     "cls": "0.012"
+     "cls": "0.01"
     }
    }
   },
   {
    "url": "https://umarcalm.pages.dev/",
    "status": 200,
-   "ms": 95,
+   "ms": 98,
    "title": "Family Stories: Turn Memories into a Story | UmarCalm",
    "meta": "UmarCalm is a family stories website only. Turn one memory of your grandparents or parents into a story with our free AI story writer, in any language.",
    "h1": 1,
@@ -218,7 +218,7 @@
      "bp": 100,
      "fcp": "0.8 s",
      "lcp": "0.8 s",
-     "tbt": "0 ms",
+     "tbt": "20 ms",
      "cls": "0.029"
     }
    }
@@ -236,7 +236,7 @@
    "words": 1996,
    "imgs": 78,
    "no_alt": 18,
-   "int": 189,
+   "int": 188,
    "ext": 51,
    "canonical": true,
    "viewport": true,
@@ -258,7 +258,7 @@
   {
    "url": "https://www.semrush.com",
    "status": 200,
-   "ms": 346,
+   "ms": 371,
    "title": "Semrush: Your Unfair Advantage for Growing Brand Visibility",
    "meta": "Semrush is the leading platform to grow and measure brand visibility across AI search, SEO, PPC, social, and more.",
    "h1": 1,
@@ -288,7 +288,7 @@
   {
    "url": "https://moz.com",
    "status": 200,
-   "ms": 100,
+   "ms": 95,
    "title": "Moz - SEO Software for Smarter Marketing",
    "meta": "Backed by the largest community of SEOs on the planet, Moz builds the tools that make SEO, content marketing, market research, digital PR, and local SEO easy. Start your free trial today!",
    "h1": 1,
@@ -322,7 +322,7 @@
   {
    "url": "https://surfer.ai/",
    "status": 200,
-   "ms": 327,
+   "ms": 207,
    "title": "Surfer - AI Visibility Platform to Get Cited in AI Search",
    "meta": "Get your brand mentioned and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews. Track your AI visibility, close mention gaps and create content AI cites and Google ranks.",
    "h1": 1,
@@ -356,7 +356,7 @@
   {
    "url": "https://seranking.com",
    "status": 200,
-   "ms": 674,
+   "ms": 690,
    "title": "SE Ranking: SEO software with data you can trust",
    "meta": "SEO software for agencies and in-house teams. Research keywords, track rankings, audit sites, and report on performance with data that holds up.",
    "h1": 1,
@@ -395,7 +395,7 @@
   "Muqable ki sites mein average 149 internal links hain, tumhari site mein 5"
  ],
  "keywords": {
-  "count": 1025,
+  "count": 1023,
   "questions": [
    "what is seo checker",
    "how check seo",
@@ -406,9 +406,9 @@
    "is a free seo audit tool",
    "what is a free seo audit tool",
    "is one of the free seo audit tool",
+   "what is keyword research",
    "how to keyword search keybind",
    "how to search a keyword in numbers",
-   "what is keyword research",
    "how keyword research",
    "how keyword search",
    "how to keyword research for youtube",
@@ -473,10 +473,10 @@
    "seo checker google",
    "seo checker website",
    "seo checker extension",
-   "seo checker free online",
    "seo checker online",
    "seo checker youtube",
    "seo checker chrome extension",
+   "seo checker online free",
    "seo checker for youtube video",
    "seo checker ahrefs",
    "seo checker ai",
@@ -526,6 +526,7 @@
    "seo error checker",
    "seo analyzer extension",
    "seo analysis extension",
+   "seo checker free online",
    "seo checker for website",
    "seo checker free tool",
    "seo checker free youtube",
@@ -586,13 +587,48 @@
    "seo level checker",
    "seo checker moz",
    "seo checker meaning",
-   "seo checker mod apk",
-   "seo checker meta"
+   "seo checker mod apk"
   ],
   "tags": [],
   "titles": []
  },
- "plan": [],
+ "plan": [
+  {
+   "priority": "high",
+   "title": "Content ki Length 331 se barha kar 2000+ Words karen",
+   "detail": "Muqabla karne wali sites par average 2333 words hain jabke aapki site par sirf 331 words hain. Content ko tafseeli banayein, user ke tamam sawalat ke jawabat shamil karen taake Google aapko niche expert samjhe."
+  },
+  {
+   "priority": "high",
+   "title": "Relevant Images aur Visual Media Shamil Karen",
+   "detail": "Aapki site par 0 images hain jabke competitors 73 images use kar rahe hain. Post me high-quality images, infographics aur diagrams add karen aur un par proper target keyword waale Alt Tags zaroor lagayein."
+  },
+  {
+   "priority": "high",
+   "title": "Strong Internal Linking Structure Banayein",
+   "detail": "Competitors ke paas average 149 internal links hain aur aap ke paas sirf 5. Related articles aur pillar pages ko aapas mein connect karen taake link juice pass ho aur Google easily crawl kar sake."
+  },
+  {
+   "priority": "medium",
+   "title": "Content Structure me H2 aur H3 Headings Barhayein",
+   "detail": "Competitor sites 9 H2 headings use kar rahi hain, aap ki site par 5 hain. Apne content ko naye sub-topics me divide karen aur H2/H3 tags me LSI keywords use karen."
+  },
+  {
+   "priority": "medium",
+   "title": "Click-Worthy Title aur Meta Description Optimize Karen",
+   "detail": "CTR (Click-Through Rate) barhane ke liye catchy title aur meta description likhein. Jaise Title: '[Main Keyword]: 2024 ki Behtareen Guide' aur Meta Description me main keyword ke sath clear call-to-action (CTA) shamil karen."
+  },
+  {
+   "priority": "low",
+   "title": "Schema Markup (Structured Data) Implement Karen",
+   "detail": "Google ko content ki Behtar samajh ke liye FAQ, Article ya Product Schema Code add karen taake Search Results mein Rich Snippets nazar aayein aur traffic barhe."
+  },
+  {
+   "priority": "low",
+   "title": "Existing Speed Score (100/100) ko Maintain Rakhein",
+   "detail": "Aapki mobile speed aur performance perfect 100/100 hai. Naye images aur content add karte waqt image compression (WebP format) zaroor use karen taake speed slow na ho."
+  }
+ ],
  "articles": [
   {
    "slug": "seo-heading-checker",
@@ -736,7 +772,6 @@
   }
  ],
  "errors": [
-  "keywords-ai: Gemini fail (gemini-3.8-flash:no reply,gemini-3.7-flash:503,gemini-flash-latest:no reply,gemini-3.5-flash:no reply). Google ne kaha: The read operation timed out",
-  "plan: Gemini fail (gemini-3.8-flash:503,gemini-3.7-flash:no reply,gemini-flash-latest:503,gemini-3.5-flash:503). Google ne kaha: This model is currently experiencing high demand. Spikes in demand are usuall"
+  "keywords-ai: Gemini fail (gemini-3.8-flash:no reply,gemini-3.7-flash:no reply,gemini-flash-latest:503,gemini-3.5-flash:503). Google ne kaha: The read operation timed out"
  ]
 }
