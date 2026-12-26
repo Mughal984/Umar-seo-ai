@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T09:45:02+00:00",
+ "generated": "2026-12-26T09:30:52+00:00",
  "site": "https://mughal984.github.io/Umar-seo-ai/",
  "ai": true,
  "sites": [
   {
    "url": "https://mughal984.github.io/Umar-seo-ai/",
    "status": 200,
-   "ms": 63,
+   "ms": 146,
    "title": "UMA SEO AI - Free automated SEO agent",
    "meta": "A free SEO agent that audits your site every day, checks speed with Google PageSpeed, compares competitors, finds keywords and writes SEO articles.",
    "h1": 1,
@@ -58,7 +58,7 @@
   {
    "url": "https://uphotos.org/",
    "status": 200,
-   "ms": 214,
+   "ms": 321,
    "title": "Uphoto: Free Passport Photo Maker Online (Any Country)",
    "meta": "Make a passport size photo online free. Uphoto sets the correct size, pixels and background color for countries worldwide, then exports JPG or PDF instantly.",
    "h1": 1,
@@ -100,7 +100,7 @@
   {
    "url": "https://speakanalytics.pages.dev/",
    "status": 200,
-   "ms": 175,
+   "ms": 148,
    "title": "SpeakMySite - Check your website by voice",
    "meta": "Check your website, YouTube channel and social pages by voice or text. Get simple answers in your own language. Free, made for people who cannot read or write.",
    "h1": 1,
@@ -134,7 +134,7 @@
      "bp": 100,
      "fcp": "0.9 s",
      "lcp": "0.9 s",
-     "tbt": "0 ms",
+     "tbt": "30 ms",
      "cls": "0"
     }
    }
@@ -142,7 +142,7 @@
   {
    "url": "https://poxstudio.netlify.app/",
    "status": 200,
-   "ms": 315,
+   "ms": 329,
    "title": "Free YouTube Thumbnail Maker Online - No Watermark | POX Studio",
    "meta": "Free YouTube thumbnail maker and photo editor online. Add text, badges and effects, export HD 1280x720 with no watermark. No signup needed.",
    "h1": 1,
@@ -176,15 +176,15 @@
      "bp": 100,
      "fcp": "1.0 s",
      "lcp": "1.0 s",
-     "tbt": "20 ms",
-     "cls": "0.012"
+     "tbt": "0 ms",
+     "cls": "0.01"
     }
    }
   },
   {
    "url": "https://umarcalm.pages.dev/",
    "status": 200,
-   "ms": 65,
+   "ms": 161,
    "title": "Family Stories: Turn Memories into a Story | UmarCalm",
    "meta": "UmarCalm is a family stories website only. Turn one memory of your grandparents or parents into a story with our free AI story writer, in any language.",
    "h1": 1,
@@ -218,7 +218,7 @@
      "bp": 100,
      "fcp": "0.8 s",
      "lcp": "0.8 s",
-     "tbt": "20 ms",
+     "tbt": "30 ms",
      "cls": "0.029"
     }
    }
@@ -228,7 +228,7 @@
   {
    "url": "https://ahrefs.com",
    "status": 200,
-   "ms": 55,
+   "ms": 76,
    "title": "Ahrefs—AI Marketing Platform Powered by Big Data",
    "meta": "We help marketers drive visibility across AI search, SEO, content, and social – with the largest AI and search databases online.",
    "h1": 1,
@@ -258,7 +258,7 @@
   {
    "url": "https://www.semrush.com",
    "status": 200,
-   "ms": 191,
+   "ms": 152,
    "title": "Semrush: Your Unfair Advantage for Growing Brand Visibility",
    "meta": "Semrush is the leading platform to grow and measure brand visibility across AI search, SEO, PPC, social, and more.",
    "h1": 1,
@@ -288,15 +288,15 @@
   {
    "url": "https://moz.com",
    "status": 200,
-   "ms": 79,
+   "ms": 94,
    "title": "Moz - SEO Software for Smarter Marketing",
    "meta": "Backed by the largest community of SEOs on the planet, Moz builds the tools that make SEO, content marketing, market research, digital PR, and local SEO easy. Start your free trial today!",
    "h1": 1,
    "h2": 16,
-   "words": 2656,
+   "words": 2675,
    "imgs": 49,
    "no_alt": 15,
-   "int": 181,
+   "int": 180,
    "ext": 16,
    "canonical": true,
    "viewport": true,
@@ -322,7 +322,7 @@
   {
    "url": "https://surfer.ai/",
    "status": 200,
-   "ms": 186,
+   "ms": 278,
    "title": "Surfer - AI Visibility Platform to Get Cited in AI Search",
    "meta": "Get your brand mentioned and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews. Track your AI visibility, close mention gaps and create content AI cites and Google ranks.",
    "h1": 1,
@@ -356,7 +356,7 @@
   {
    "url": "https://seranking.com",
    "status": 200,
-   "ms": 652,
+   "ms": 816,
    "title": "SE Ranking: SEO software with data you can trust",
    "meta": "SEO software for agencies and in-house teams. Research keywords, track rankings, audit sites, and report on performance with data that holds up.",
    "h1": 1,
@@ -389,7 +389,7 @@
   }
  ],
  "gaps": [
-  "Muqable ki sites mein average 2331 words hain, tumhari site mein 331",
+  "Muqable ki sites mein average 2335 words hain, tumhari site mein 331",
   "Muqable ki sites mein average 9 H2 headings hain, tumhari site mein 5",
   "Muqable ki sites mein average 73 images hain, tumhari site mein 0",
   "Muqable ki sites mein average 149 internal links hain, tumhari site mein 5"
@@ -469,9 +469,9 @@
   ],
   "others": [
    "seo checker",
-   "seo checker website",
    "seo checker free",
    "seo checker google",
+   "seo checker website",
    "seo checker extension",
    "seo checker online",
    "seo checker youtube",
@@ -590,63 +590,39 @@
    "seo checker mod apk"
   ],
   "tags": [
-   "seo checker",
-   "free seo checker",
-   "seo checker google",
-   "seo index checker",
-   "seo checker da pa",
-   "seo performance checker",
-   "seo checker speed",
-   "seo checker traffic",
-   "seo check online",
-   "seo density checker",
-   "seo plagiarism checker",
-   "free seo audit",
-   "seo quick check",
-   "seo checker no sign up",
-   "seo metadata checker"
+   "AI SEO Checker",
+   "Spam Score Checker",
+   "Keyword Density",
+   "SEO Performance",
+   "SEO Index Checker",
+   "SEO Speed Test",
+   "Traffic Checker",
+   "Local SEO Tool",
+   "Blog SEO Checker",
+   "DA PA Checker",
+   "Page SEO Check",
+   "SEO Text Checker",
+   "Lighthouse SEO",
+   "SEO Plagiarism",
+   "Free SEO Tools"
   ],
   "titles": [
-   "Free SEO Checker No Sign Up | Instant Audit",
-   "SEO Index Checker: Check Google Index Status",
-   "SEO Performance Checker: Speed & Web Vitals",
-   "SEO Checker DA PA: Check Authority Scores Free",
-   "Free SEO Plagiarism Checker & Content Scanner"
+   "Free AI SEO Checker for Fast Ranking",
+   "SEO Spam Score Checker: Audit Your Site",
+   "SEO Density Checker: Smart Keyword Guide",
+   "Free SEO Performance Checker Online",
+   "Best SEO Checker for Blog Articles"
   ]
  },
- "plan": [
-  {
-   "priority": "high",
-   "title": "Content Ki Length Barhain (Word Count)",
-   "detail": "Muqabla karne wali sites par average 2331 words hain jabke aap ki site par sirf 331 words hain. Detailed aur comprehensive content likhein taake search engines aap ke page ko top rank dein."
-  },
-  {
-   "priority": "high",
-   "title": "Images Aur Visual Media Add Karein",
-   "detail": "Aap ki site par filhal 0 images hain jabke competitors 73 images use kar rahe hain. High-quality images, infographics, aur SEO-friendly Alt Tags shamil karein."
-  },
-  {
-   "priority": "high",
-   "title": "Internal Linking Network Mazboot Karein",
-   "detail": "Competitors ke paas 149 internal links hain jabke aap ke paas sirf 5 hain. Apni site ke doosre relevant pages aur articles ko link karein taake authority transfer ho sake."
-  },
-  {
-   "priority": "medium",
-   "title": "Heading Structure (H2/H3 Tags) Behtar Karein",
-   "detail": "Competitors ke average 9 H2 tags ke muqable mein aap ke paas 5 hain. Content ko tafseel se divide karne ke liye mazeed Subheadings (H2 aur H3) shamil karein."
-  },
-  {
-   "priority": "medium",
-   "title": "Title Aur Meta Description Optimization",
-   "detail": "Naye content aur high-volume keywords ke mutabiq Title Tag aur Meta Description ko Update karein taake Click-Through Rate (CTR) mazeed behtar ho."
-  },
-  {
-   "priority": "low",
-   "title": "Speed Performance Ko Maintain Rakhein",
-   "detail": "Aap ki mobile speed 100/100 hai jo behtareen hai. Nayi images add karte waqt unhe WebP format mein compress karein taake speed par koi asar na pare."
-  }
- ],
+ "plan": [],
  "articles": [
+  {
+   "slug": "seo-density-checker",
+   "title": "SEO Density Checker: Optimize Content Without Stuffing",
+   "desc": "Use an SEO density checker to optimize your content naturally. Learn ideal keyword density rules, avoid search penalties, and boost your rankings today.",
+   "date": "2026-12-26",
+   "keyword": "seo density checker"
+  },
   {
    "slug": "seo-checker-no-sign-up",
    "title": "Instant SEO Checker: Audit Websites with No Sign Up",
@@ -779,14 +755,11 @@
    "desc": "Learn how an SEO check AI tool can instantly audit your website, discover top keywords, analyze competitors, and improve your search rankings.",
    "date": "2026-11-28",
    "keyword": "seo check ai"
-  },
-  {
-   "slug": "seo-checker-free-tool",
-   "title": "How to Use a Free SEO Checker Tool to Boost Rankings",
-   "desc": "Learn how to use a free SEO checker tool to run site audits, find high-intent keywords, analyze competitors, and optimize content to boost rankings.",
-   "date": "2026-11-27",
-   "keyword": "seo checker free tool"
   }
  ],
- "errors": []
+ "errors": [
+  "article: Gemini fail (gemini-3.8-flash:no reply,gemini-3.7-flash:no reply,gemini-flash-latest:no reply). Google ne kaha: The read operation timed out",
+  "article: Gemini fail (gemini-3.8-flash:no reply,gemini-3.7-flash:no reply,gemini-flash-latest:503,gemini-3.5-flash:503). Google ne kaha: The read operation timed out",
+  "plan: Gemini fail (gemini-3.8-flash:no reply,gemini-3.7-flash:no reply,gemini-flash-latest:no reply). Google ne kaha: The read operation timed out"
+ ]
 }
