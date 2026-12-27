@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T09:30:52+00:00",
+ "generated": "2026-12-27T09:41:50+00:00",
  "site": "https://mughal984.github.io/Umar-seo-ai/",
  "ai": true,
  "sites": [
   {
    "url": "https://mughal984.github.io/Umar-seo-ai/",
    "status": 200,
-   "ms": 146,
+   "ms": 85,
    "title": "UMA SEO AI - Free automated SEO agent",
    "meta": "A free SEO agent that audits your site every day, checks speed with Google PageSpeed, compares competitors, finds keywords and writes SEO articles.",
    "h1": 1,
@@ -58,7 +58,7 @@
   {
    "url": "https://uphotos.org/",
    "status": 200,
-   "ms": 321,
+   "ms": 294,
    "title": "Uphoto: Free Passport Photo Maker Online (Any Country)",
    "meta": "Make a passport size photo online free. Uphoto sets the correct size, pixels and background color for countries worldwide, then exports JPG or PDF instantly.",
    "h1": 1,
@@ -100,7 +100,7 @@
   {
    "url": "https://speakanalytics.pages.dev/",
    "status": 200,
-   "ms": 148,
+   "ms": 119,
    "title": "SpeakMySite - Check your website by voice",
    "meta": "Check your website, YouTube channel and social pages by voice or text. Get simple answers in your own language. Free, made for people who cannot read or write.",
    "h1": 1,
@@ -134,7 +134,7 @@
      "bp": 100,
      "fcp": "0.9 s",
      "lcp": "0.9 s",
-     "tbt": "30 ms",
+     "tbt": "40 ms",
      "cls": "0"
     }
    }
@@ -142,7 +142,7 @@
   {
    "url": "https://poxstudio.netlify.app/",
    "status": 200,
-   "ms": 329,
+   "ms": 285,
    "title": "Free YouTube Thumbnail Maker Online - No Watermark | POX Studio",
    "meta": "Free YouTube thumbnail maker and photo editor online. Add text, badges and effects, export HD 1280x720 with no watermark. No signup needed.",
    "h1": 1,
@@ -184,7 +184,7 @@
   {
    "url": "https://umarcalm.pages.dev/",
    "status": 200,
-   "ms": 161,
+   "ms": 105,
    "title": "Family Stories: Turn Memories into a Story | UmarCalm",
    "meta": "UmarCalm is a family stories website only. Turn one memory of your grandparents or parents into a story with our free AI story writer, in any language.",
    "h1": 1,
@@ -218,7 +218,7 @@
      "bp": 100,
      "fcp": "0.8 s",
      "lcp": "0.8 s",
-     "tbt": "30 ms",
+     "tbt": "40 ms",
      "cls": "0.029"
     }
    }
@@ -228,7 +228,7 @@
   {
    "url": "https://ahrefs.com",
    "status": 200,
-   "ms": 76,
+   "ms": 68,
    "title": "Ahrefs—AI Marketing Platform Powered by Big Data",
    "meta": "We help marketers drive visibility across AI search, SEO, content, and social – with the largest AI and search databases online.",
    "h1": 1,
@@ -258,7 +258,7 @@
   {
    "url": "https://www.semrush.com",
    "status": 200,
-   "ms": 152,
+   "ms": 195,
    "title": "Semrush: Your Unfair Advantage for Growing Brand Visibility",
    "meta": "Semrush is the leading platform to grow and measure brand visibility across AI search, SEO, PPC, social, and more.",
    "h1": 1,
@@ -288,7 +288,7 @@
   {
    "url": "https://moz.com",
    "status": 200,
-   "ms": 94,
+   "ms": 85,
    "title": "Moz - SEO Software for Smarter Marketing",
    "meta": "Backed by the largest community of SEOs on the planet, Moz builds the tools that make SEO, content marketing, market research, digital PR, and local SEO easy. Start your free trial today!",
    "h1": 1,
@@ -322,7 +322,7 @@
   {
    "url": "https://surfer.ai/",
    "status": 200,
-   "ms": 278,
+   "ms": 187,
    "title": "Surfer - AI Visibility Platform to Get Cited in AI Search",
    "meta": "Get your brand mentioned and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews. Track your AI visibility, close mention gaps and create content AI cites and Google ranks.",
    "h1": 1,
@@ -356,7 +356,7 @@
   {
    "url": "https://seranking.com",
    "status": 200,
-   "ms": 816,
+   "ms": 631,
    "title": "SE Ranking: SEO software with data you can trust",
    "meta": "SEO software for agencies and in-house teams. Research keywords, track rankings, audit sites, and report on performance with data that holds up.",
    "h1": 1,
@@ -395,7 +395,7 @@
   "Muqable ki sites mein average 149 internal links hain, tumhari site mein 5"
  ],
  "keywords": {
-  "count": 1023,
+  "count": 1022,
   "questions": [
    "what is seo checker",
    "how check seo",
@@ -590,32 +590,70 @@
    "seo checker mod apk"
   ],
   "tags": [
-   "AI SEO Checker",
-   "Spam Score Checker",
-   "Keyword Density",
+   "SEO Checker",
+   "AI SEO",
+   "Website Audit",
+   "Content SEO",
    "SEO Performance",
-   "SEO Index Checker",
-   "SEO Speed Test",
+   "Metadata Checker",
+   "Keyword Ideas",
+   "Competitor Analysis",
+   "Free SEO Tool",
    "Traffic Checker",
-   "Local SEO Tool",
-   "Blog SEO Checker",
-   "DA PA Checker",
-   "Page SEO Check",
-   "SEO Text Checker",
-   "Lighthouse SEO",
-   "SEO Plagiarism",
-   "Free SEO Tools"
+   "Site Analysis",
+   "SEO Optimization",
+   "On-Page Audit",
+   "SEO Score",
+   "Search Rankings"
   ],
   "titles": [
-   "Free AI SEO Checker for Fast Ranking",
-   "SEO Spam Score Checker: Audit Your Site",
-   "SEO Density Checker: Smart Keyword Guide",
-   "Free SEO Performance Checker Online",
-   "Best SEO Checker for Blog Articles"
+   "Free AI SEO Checker: Audit, Keywords & Competitors",
+   "AI SEO Checker: Free Website Audit & Keyword Tool",
+   "Best Free AI SEO Checker for Website Audits",
+   "Online AI SEO Checker & Competitor Analysis Tool",
+   "Free SEO Checker Online: AI Audits & Keyword Ideas"
   ]
  },
- "plan": [],
+ "plan": [
+  {
+   "priority": "high",
+   "title": "Content Ki Length Barhain (Word Count Increase Karein)",
+   "detail": "Muqable ki sites par average 2335 words hain jabke aap ki site par sirf 331 words hain. Content ko comprehensive banayein aur detailed jankari shamil karein taake search engine aur users dono ko value mile."
+  },
+  {
+   "priority": "high",
+   "title": "High-Quality Images Aur Visual Content Add Karein",
+   "detail": "Aap ki site par abhi 0 images hain jabke competitors ke paas average 73 images hain. Relevant images, infographics aur diagrams add karein aur un mein proper SEO Alt Text zaroor shamil karein."
+  },
+  {
+   "priority": "high",
+   "title": "Internal Linking Strategy Ko Behtar Banayein",
+   "detail": "Aap ke paas sirf 5 internal links hain jabke competitors ke average 149 links hain. Apne doosre relevant pages aur posts ko aapas mein link karein taake link equity pass ho aur crawlability behtar ho."
+  },
+  {
+   "priority": "medium",
+   "title": "H2 Sub-headings Ki Tadad Barhain",
+   "detail": "Content mein H2 headings ki tadad 5 se barha kar 9 ya us se zyada karein. Apne content ko mukhtalif sub-topics mein takseem karein taake readability aur keyword targeting improve ho."
+  },
+  {
+   "priority": "medium",
+   "title": "Meta Title Aur Meta Description Optimize Karein",
+   "detail": "Naye content ke mutabiq compelling Meta Title (50-60 characters) aur Meta Description (150-160 characters) likhein jin mein primary aur secondary keywords natural tarike se shamil hon."
+  },
+  {
+   "priority": "low",
+   "title": "Speed Performance Ko Maintain Rakhein",
+   "detail": "Aap ki site ka speed score 100/100 bohot zabardast hai. Naye images aur internal links add karte waqt WebP image format aur lazy loading use karein taake speed 100/100 hi rahe."
+  }
+ ],
  "articles": [
+  {
+   "slug": "seo-checker-content",
+   "title": "SEO Checker for Content: Optimize Articles with AI",
+   "desc": "Use an AI SEO checker for content to audit on-page factors, uncover keyword gaps, analyze competitors, and optimize articles for higher search rankings.",
+   "date": "2026-12-27",
+   "keyword": "seo checker content"
+  },
   {
    "slug": "seo-density-checker",
    "title": "SEO Density Checker: Optimize Content Without Stuffing",
@@ -748,18 +786,7 @@
    "desc": "Learn how to SEO check keyword rankings for free using search console data and AI tools. Track positions, spot trends, and optimize your site.",
    "date": "2026-11-29",
    "keyword": "seo check keyword rankings"
-  },
-  {
-   "slug": "seo-check-ai",
-   "title": "How to Use SEO Check AI for Instant Website Audits",
-   "desc": "Learn how an SEO check AI tool can instantly audit your website, discover top keywords, analyze competitors, and improve your search rankings.",
-   "date": "2026-11-28",
-   "keyword": "seo check ai"
   }
  ],
- "errors": [
-  "article: Gemini fail (gemini-3.8-flash:no reply,gemini-3.7-flash:no reply,gemini-flash-latest:no reply). Google ne kaha: The read operation timed out",
-  "article: Gemini fail (gemini-3.8-flash:no reply,gemini-3.7-flash:no reply,gemini-flash-latest:503,gemini-3.5-flash:503). Google ne kaha: The read operation timed out",
-  "plan: Gemini fail (gemini-3.8-flash:no reply,gemini-3.7-flash:no reply,gemini-flash-latest:no reply). Google ne kaha: The read operation timed out"
- ]
+ "errors": []
 }
